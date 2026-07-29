@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://logistics.ajaynxt.com/sitemap.xml
